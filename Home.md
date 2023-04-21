@@ -1,6 +1,10 @@
 # MySql
-##  Cconcepto generaall de bases de  datos 
-Seggun la  RAE BDD  es el “conjunto de datos organizado de tal modo que permita obtener con rapidez diversos tipos de información”
+##  Cconcepto generaal de bases de  datos 
+Según la  RAE BDD  es el “conjunto de datos organizado de tal modo que permita obtener con rapidez diversos tipos de información”.
+**MySql** es un sistema de bases de datos de código abierto que para almacenar y gestionar grandes cantidades de datos con alta escalabilidad y de fácil administración.
+
+### Qué es MySql Server
+MySql Server es un sistema de gestión de bases de datos relacionales, en adelante RDBMS(relational database management system).Algunos de los RDBMS más conocidos son MySQL, PostgreSQL, MariaDB, Microsoft SQL Server y Oracle Database.
 
 ###  Modelo  entiddad  reelación  
   - **Modelo Conceptual**, denominado *Modelo de Entidad-Relación*, es una representación gráfica o mapeo de los datos y la relación existente entre ellos. Igualmente es una representación abstracta de los datos de una BD independiente de su estructura final.
