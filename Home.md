@@ -62,12 +62,11 @@ En sql no existe un tipo de instrucción específica para la creación de una BD
 Antes de diseñar una BD es importe conocer algunos principios fundamentales tales como:
 * Dividir la información en tablas por temas, tratando de evitar redundancias
 * Organizar la información suficiente de acuerdo a cada caso
-* Divida la informacion en tablas
 * Convierta cada elemeto en un campo que se mostrará como columna en la tabla
 * Espicífique las claves primarias
 * Busque en cada una de las tablas la relación existente entre sí
-* Cree las tablas y realice algunos ajustos despues de comprobar su diseño
-* Aplque reglas de normalización para verificar si esán estructuradas de una forma correcta.
+* Realice algunos ajustos y despues de compruebe su diseño
+* Aplque reglas de normalización para verificar si esán estructuradas de forma correcta.
 
 ```sql
 
