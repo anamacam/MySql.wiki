@@ -34,7 +34,7 @@ El DBMS en software de propósito general que facilita los procesos de la BD ent
    - *Compartir* la BD y permitir que varios usuarios accedan a ella de forma simultánea.
    - Realizar *Consultas que provoca la recuperacion de algun dato.
    - Realizar *Transaciones* que se relacionan con la lectura o escritura de datos.
-   - La *protección* de la BD contra funcionamiento defectuoso y el acceso  no autorizado-
+   - La *protección* de la BD contra funcionamiento defectuoso y el acceso  no autorizado.
    - El *Mantenimiento* a lo largo del tiempo permitiendo la evulución del sistema de acuedo al cambio de requisitos en su ciclo de vida.
 
 ## SQL
@@ -54,6 +54,10 @@ La ejecución de cláusulas en SQL  tiene varias fases para que se puedan ejecut
  2. La **optimización** : las estadísticas de almacenamiento obtenidos determinas los posibles caminos de acceso y costo para generar el mejor plan de ejecución de la clúsula.
 
 Una sentencia SQL  sigue una sintaxis para que funcione de manera correcta de acuerdo al motor. Su sintaxis se estructura iniciando con un **Verbo** o palabra reservada que indica la acción a realizar y segidamente algunas obligaciones u opciones que completan la cláusula.
+
+
+     
+
 
 
 
