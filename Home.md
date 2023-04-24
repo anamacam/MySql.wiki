@@ -9,7 +9,7 @@ Este concepto fue introducido en 1970 para definir una estructura de datos relac
 
 ## Entidad 
 
-La entidad es un **objeto** del mundo real y que se diferencia de los demás de manera unívoca por el comnjunto de propiedades y valores. Las entidades pueden seer *concretas o abstractas*. Es decir, pueden refereirse a una persona con un identificador único de manera concreta, o pueden referirse a un concepto como una transación bancaria.
+La entidad es un *objeto* del mundo real y que se diferencia de los demás de manera unívoca por el comnjunto de propiedades y valores. Las entidades pueden seer *concretas o abstractas*. Es decir, pueden refereirse a una persona con un identificador único de manera concreta, o pueden referirse a un concepto como una transación bancaria.
 
 ## Atributos
 
