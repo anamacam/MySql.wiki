@@ -37,6 +37,26 @@ El DBMS en software de propósito general que facilita los procesos de la BD ent
    - La *protección* de la BD contra funcionamiento defectuoso y el acceso  no autorizado-
    - El *Mantenimiento* a lo largo del tiempo permitiendo la evulución del sistema de acuedo al cambio de requisitos en su ciclo de vida.
 
+## SQL
+
+SQL (Structured Query Language) es un lenguaje de consulta estructurado para relizar sentencias SQL en un lenguaje de programación de proposito general.
+
+## Tipos de Instrucciones SQL 
+SQL es considerado un sublenguaje por su naturaleza de no procesamiento. Aun así, SQL posee métodos para categorizar las instruccciones de acuerdoa la función que realicen:
+ - **DDL** o Data Definition Lenguaje se usa para crear, modificar o eliminar objetos en una BD . Las sentencias comunmente asiciadas a las instrucciones DDL son: ** CREATE, ALTER Y DROP.
+ - **DCL**, Data Control Lenguage permite controlar el usuario en una BD y los controles de acceso específicos para ese usuario que puede ser un programa, persona o aplicación. A través del comando DCL se pueden otorgar o revocar el acceso con las instrucciones  GRANT o REVOKE.
+ - ** DML**, Data Manipulation Lenguage, es utilizado para manipular los datos almacenados como: eliminar, agregar, modificar o recuperar datos. Las sentencias comunmente utilizadas como instrucccion son: SELECT, INSERT, UPDATE Y DELETE.
+
+## Cláusulas SQL
+
+La ejecución de cláusulas en SQL  tiene varias fases para que se puedan ejecutar correctamente.
+ 1. La fase de **análisia y verificación** : En esta fase se verifica si la cláusula se ha formulado correctamente y es analizada por el optimizador.
+ 2. La **optimización** : las estadísticas de almacenamiento obtenidos determinas los posibles caminos de acceso y costo para generar el mejor plan de ejecución de la clúsula.
+
+Una sentencia SQL  sigue una sintaxis para que funcione de manera correcta de acuerdo al motor. Su sintaxis se estructura iniciando con un **Verbo** o palabra reservada que indica la acción a realizar y segidamente algunas obligaciones u opciones que completan la cláusula.
+
+
+
 
 
 
