@@ -23,7 +23,7 @@ La relación, es la asociación existente enre las entidades. La entidad "Client
 
 ## Razón de cardinalidad y participación
 
-La razon de **cardinalidad** de una relación específica con el numero máximo de participación. Un número de documento puede pertenecer y si, y solo si a una persona, es una relacion de cardinalidad de 1 a 1. Mientras que la entidad "Propuedades" puede tener una relacion de cardinalidad de uno a muchos cuando la entidad "Persona" puede poseer una o muchas propiedades. En la relación de **participación** hay dos tipos de de restricciones, tota y parcial, es decir que su existencia depende de relación con otra entidad. 
+La razon de **cardinalidad** de una relación específica con el numero máximo de participación. Un número de documento puede pertenecer y si, y solo si a una persona, es una relacion de cardinalidad de 1 a 1. Mientras que la entidad "Propuedades" puede tener una relacion de cardinalidad de uno a muchos cuando la entidad "Persona" puede poseer una o muchas propiedades. En la relación de **participación** hay dos tipos de de restricciones, total y parcial, es decir que su existencia depende de relación con otra entidad. 
 
 ## Sistemas de gestión de bases de datos (DBMS)
 
@@ -32,7 +32,7 @@ El DBMS en software de propósito general que facilita los procesos de la BD ent
    - La *costruccción* de la BD en un medio controlado.
    - La *manipulación* de los datos en forma de consultas, recuperación , actualizacion y generación de informes a partir del la BD.
    - *Compartir* la BD y permitir que varios usuarios accedan a ella de forma simultánea.
-   - Realizar *Consultas que provoca la recuperacion de algun dato.
+   - Realizar *Consultas* que provoca la recuperacion de algun dato.
    - Realizar *Transaciones* que se relacionan con la lectura o escritura de datos.
    - La *protección* de la BD contra funcionamiento defectuoso y el acceso  no autorizado.
    - El *Mantenimiento* a lo largo del tiempo permitiendo la evulución del sistema de acuedo al cambio de requisitos en su ciclo de vida.
