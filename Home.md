@@ -55,11 +55,64 @@ La ejecución de cláusulas en SQL  tiene varias fases para que se puedan ejecut
 
 Una sentencia SQL sigue una sintaxis para que funcione de manera correcta de acuerdo al motor. Su sintaxis se estructura iniciando con un **Verbo** o palabra reservada que indica la acción a realizar y segidamente algunas obligaciones u opciones que completan la cláusula.
 
- 
+## Creación de una BD con el stándar SQL
+
+En sql no existe un tipo de instrucción específica para la creación de una BD puesto que pueden ser pequeñas para un negocio familar o profundamentes complejas como las corporativas.
+
+Antes de diseñar una BD es importe conocer algunos principios fundamentales tales como:
+* Dividir la información en tablas por temas, tratando de evitar redundancias
+* Organizar la información suficiente de acuerdo a cada caso
+* Divida la informacion en tablas
+* Convierta cada elemeto en un campo que se mostrará como columna en la tabla
+* Espicífique las claves primarias
+* Busque en cada una de las tablas la relación existente entre sí
+* Cree las tablas y realice algunos ajustos despues de comprobar su diseño
+* Aplque reglas de normalización para verificar si esán estructuradas de una forma correcta.
+
+```sql
+
+// Muestra las BD existentes
+SHOW DATABASES;
+// Crea una nueva BD
+CREATE DATABASE IF NOT EXISTS AdaDB;
+// Verifica la creación de la nueva BD
+SHOW DATABASES;
+// Dispones la BD para crear las tables dentro de la misma
+USE AdaDB;
+
+```
+
+SHOW DATABASES;
+| Databases|
+|-----:|
+| mysql |               
+| test  |               
+| AdaDB |                
+
+## Cración de tablas 
 
 
+```sql
+ CREATE TABLE `Cliente` 
+(
+    `id`	INT,
+    `name`	VARCHAR(512),
+    `age`	INT,
+    `gender`	VARCHAR(512)
+);
 
+INSERT INTO `Cliente` (`id`, `name`, `age`, `gender`) VALUES ('1', 'Roberta', '39', 'M');
+INSERT INTO `Cliente` (`id`, `name`, `age`, `gender`) VALUES ('2', 'Oliver', '25', 'M');
+INSERT INTO `Cliente` (`id`, `name`, `age`, `gender`) VALUES ('3', 'Shayna', '18', 'F');
+INSERT INTO `Cliente` (`id`, `name`, `age`, `gender`) VALUES ('4', 'Fechin', '18', 'M');
 
+```
+| **id** | **name** | **age** | **gender** |
+|--------|----------|---------|------------|
+| 1      | Roberta  | 39      | M          |
+| 2      | Oliver   | 25      | M          |
+| 3      | Shayna   | 18      | F          |
+| 4      | Fechin   | 18      | M          |
 
          
 
