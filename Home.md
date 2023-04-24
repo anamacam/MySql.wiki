@@ -53,7 +53,15 @@ La ejecución de cláusulas en SQL  tiene varias fases para que se puedan ejecut
  1. La fase de **análisia y verificación** : En esta fase se verifica si la cláusula se ha formulado correctamente y es analizada por el optimizador.
  2. La **optimización** : las estadísticas de almacenamiento obtenidos determinas los posibles caminos de acceso y costo para generar el mejor plan de ejecución de la clúsula.
 
-Una sentencia SQL  sigue una sintaxis para que funcione de manera correcta de acuerdo al motor. Su sintaxis se estructura iniciando con un **Verbo** o palabra reservada que indica la acción a realizar y segidamente algunas obligaciones u opciones que completan la cláusula.
+Una sentencia SQL sigue una sintaxis para que funcione de manera correcta de acuerdo al motor. Su sintaxis se estructura iniciando con un **Verbo** o palabra reservada que indica la acción a realizar y segidamente algunas obligaciones u opciones que completan la cláusula.
+
+ 
+
+
+
+
+
+         
 
 
      
