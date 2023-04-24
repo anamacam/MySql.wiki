@@ -3,18 +3,18 @@
 Según la  RAE BDD  es el “conjunto de datos organizado de tal modo que permita obtener con rapidez diversos tipos de información”.Aunque no existe una definición absoluta para el término bases de datos, pudiera resumirse como una colección de datos organizados en un formacto estructurado o metadatos.
 
 
-##  Modelo  Reelacional
+##  Modelo  Relacional
 
-Este concepto fue introducido en 1970 para definir una estructura de datos relacional que permite manipular los datos bajo los principios matemáticos de la teoría de conjuntos y lógica de predicados, cuyo núcleo es la relación existente en una matrix compuesta de filas llamada tuplas y columnas que representan un atributo.
+Este concepto fue introducido en 1970 para definir una estructura de datos relacional que permite manipular los datos bajo los principios matemáticos de la teoría de conjuntos y lógica de predicados, cuyo núcleo es la relación existente en una matrix compuesta de filas llamadas tuplas y columnas que representan un atributo.
 
 ## Entidad 
 
-La entidad es un *objeto* del mundo real y que se diferencia de los demás de manera unívoca por el comnjunto de propiedades y valores. Las entidades pueden seer *concretas o abstractas*. Es decir, pueden refereirse a una persona con un identificador único de manera concreta, o pueden referirse a un concepto como una transación bancaria.
+La entidad es un *objeto* del mundo real y que se diferencia de los demás de manera unívoca por el conjunto de propiedades y valores. Las entidades pueden ser *concretas o abstractas*. Es decir, pueden referirse a una persona con un identificador único de manera concreta, o pueden referirse a un concepto como una transación bancaria.
 
 ## Atributos
 
 Las entidades estan representadas por sus atributos o propiedades que poseen un valor para cada atributo llamaddos **Dominios**. En un modelo Entidad-Relación, en adelate E-R, los atributos se caracterizan por los siguientes tipos:
-  - **Atributos compuestos**: son aquellos que se pueden dividar en datos de forma jerárquica. Un ejemplo de un atributo compuesto seria el atributo "Direción" de de una Entidad "Cliente". La "dirección" del cliente puede subdividirse en atributos simples o atómicos como : Ciudad, municipio y código postal.
+  - **Atributos compuestos**: son aquellos que se pueden dividar en datos de forma jerárquica. Un ejemplo de un atributo compuesto sería el atributo "Direción" de de una Entidad "Cliente". La "dirección" del cliente puede subdividirse en atributos simples o atómicos como : Ciudad, municipio y código postal.
   - **Monovalor y multivalor** : En general la mayoría de los atributos poseen un solo valor para cada una de sus entidades. Sin embargo, existen atributos multivalor. Por ejemplo, el número de identificación de una persona es un atributo único. Sin embargo, el atributo "cuenta" puede ser un atributo multivalor ya que una persona, con identificador único puede poseer una o varias cuentas.
   - **Almacenados y derivados** : En algunos casos, dos o más valores pueden estar realacionados entre si. Un ejemplo de esto sería la edad de una persona que se relaciona con su fecha de nacimento. La edad entonces sería un atributo *derivado* del atributo *almacenado* fecha de nacimiento.
 
@@ -23,7 +23,7 @@ La relación, es la asociación existente enre las entidades. La entidad "Client
 
 ## Razón de cardinalidad y participación
 
-La razon de **cardinalidad** de una relación específica con el numero máximo de participación. Un número de documento puede pertenecer y si, y solo si a una persona, es una relacion de cardinalidad de 1 a 1. Mientras que la entidad "Propuedades" puede tener una relacion de cardinalidad de uno a muchos cuando la entidad "Persona" puede poseer una o muchas propiedades. En la relación de **participación** hay dos tipos de de restricciones, total y parcial, es decir que su existencia depende de relación con otra entidad. 
+La razon de **cardinalidad** de una relación específica con el número máximo de participación. Un número de documento puede pertenecer si, y solo si, a una persona, esta es una relacion de cardinalidad de 1 a 1. Mientras que la entidad "Propiedades" puede tener una relacion de cardinalidad de uno a muchos cuando la entidad "Persona" puede poseer una o muchas propiedades. En la relación de **participación** hay dos tipos de de restricciones, total y parcial, es decir que su existencia depende de relación con otra entidad. 
 
 ## Sistemas de gestión de bases de datos (DBMS)
 
