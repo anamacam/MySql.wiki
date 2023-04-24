@@ -59,14 +59,14 @@ Una sentencia SQL sigue una sintaxis para que funcione de manera correcta de acu
 
 En sql no existe un tipo de instrucción específica para la creación de una BD puesto que pueden ser pequeñas para un negocio familar o profundamentes complejas como las corporativas.
 
-Antes de diseñar una BD es importe conocer algunos principios fundamentales tales como:
-* Dividir la información en tablas por temas, tratando de evitar redundancias
+Antes de diseñar una BD es importante conocer algunos principios fundamentales tales como:
+* Dividir la información en tablas por temas, tratando de evitar redundancia
 * Organizar la información suficiente de acuerdo a cada caso
 * Convierta cada elemeto en un campo que se mostrará como columna en la tabla
 * Espicífique las claves primarias
 * Busque en cada una de las tablas la relación existente entre sí
-* Realice algunos ajustos y despues de compruebe su diseño
-* Aplque reglas de normalización para verificar si esán estructuradas de forma correcta.
+* Realice algunos ajustos y después de compruebe su diseño
+* Aplique reglas de normalización para verificar si esán estructuradas de forma correcta.
 
 ```sql
 
@@ -88,6 +88,11 @@ SHOW DATABASES;
 | test  |               
 | AdaDB |                
 
+## Tipos de datos
+Los tipos de datos estan determinados por los atributos que pueden ser de tipo numérico, booleanos, cadena de bits, cadena de caracteres y de tipo fecha y hora.
+
+## Valores predeterminados
+En SQL se permite especificar restrincciones como NOT NULL para un atributo en particular. Los valores predeterminados en una tupla sin especificación usará el valor NULL como predeterminado siempre y cuando no tenga restrincción de NOT NULL o con el atributo de dominio y la clúsa CHECK.
 ## Cración de tablas 
 
 
